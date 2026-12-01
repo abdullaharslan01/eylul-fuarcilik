@@ -46,7 +46,12 @@
   24 Kasım 2026'da iki mağazada incelemeye gönderildi; ikisi de yayında (Android 25, iOS 26 Kasım).
   **2.4** (iOS build 29, Android versionCode 23: etkinlik sayfasında Saat / Süre / Katılım / Yer tek kartta alt alta,
   uzun değer iki satır + "Devamını oku"; Katılım yalnızca panelde yazıldıysa; "Fuar yeri" haritasında konum izni
-  reddedildiyse "Ayarları aç") 26 Kasım 2026'da iki mağazada incelemeye gönderildi; yayınlama elle (kullanıcı onayıyla).
+  reddedildiyse "Ayarları aç") 26 Kasım 2026'da iki mağazada incelemeye gönderildi; ikisi de yayında (1 Aralık itibarıyla).
+  **2.5** (iOS build 31, Android versionCode 25: kitap sayfası raftaki kapaktan büyüyerek açılır — iOS 18+ zoom geçişi,
+  Android kapaktan ölçek —; kapak, ad ve yazar beyaz kartta, arkasında bulanık kapak; kapağa dokununca tam ekran,
+  iki parmak / çift dokunuşla yakınlaştırma, aşağı çekince kapanır; yazar sayfasında "Etkinlik" takvim kartlarıyla gün
+  gün listeye kayar; başka ekrandan Takvim'e geçince arama temizlenir) 1 Aralık 2026'da iki mağazada incelemeye
+  gönderildi; iOS yayınlama elle. Mağaza açıklaması bu sürümle kullanıcının verdiği metinle değişti (iki mağazada aynı).
   App Store ekran görüntüleri 2.4'te yenilendi: 6.9" (1320×2868, iPhone 17 Pro Max) 7 görsel, Media Manager ›
   "iPhone with Dynamic Island (large display)"; İngilizce ve 6.3" bu setten türer ("Using Existing Assets"). 1–5 canlı
   veriyle, Hediyeler (6–7) yerel docker'da demo hesapla (canlıda hediye yokken). Play görselleri eski (Play en çok 2:1 ister).
@@ -463,7 +468,7 @@ ayrı commit ve push yapılır.
   - `API_BASE_URL` Debug ve Release'de `https://fuar.bulbi.co`.
   - "API adresi" build phase'i, Release'de adres boşsa derlemeyi durdurur.
   - `PUSH_TOPIC_PREFIX` Debug'da `test-`, Release'de boş.
-  - Sürüm: `MARKETING_VERSION 2.4`, `CURRENT_PROJECT_VERSION 29`. **Sonraki yükleme build 30.**
+  - Sürüm: `MARKETING_VERSION 2.5`, `CURRENT_PROJECT_VERSION 31`. **Sonraki yükleme build 32.**
 - **Mağaza yüklemesi:**
   - `xcodebuild archive`, ardından `xcodebuild -exportArchive` (ExportOptions: app-store-connect, destination upload,
     team `Q47SYK6PMC`).
@@ -496,7 +501,7 @@ ayrı commit ve push yapılır.
   - `gradle.properties › apiBaseUrl=https://fuar.bulbi.co` (`BuildConfig.API_BASE_URL`). Adres boşsa **release**
     derlemesi durur; debug durmaz.
   - İmza `android/signing/` klasöründen gelir (repoda yok, yalnızca bu Mac'te; yükleme anahtarı).
-  - Sürüm: `versionName 2.4`, `versionCode 23`. **Sonraki yükleme versionCode 24.**
+  - Sürüm: `versionName 2.5`, `versionCode 25`. **Sonraki yükleme versionCode 26.**
   - Play'e AAB yüklenir. Tarayıcıdan yüklemede 10 MB sınırı var: büyük paket parçalanıp sayfada birleştirilir.
 - Yerel docker'a karşı derleme (emülatör):
   ```bash
