@@ -294,7 +294,7 @@ ayrı commit ve push yapılır.
 | Kütüphane | `/library/publishers, authors, books`: her organizasyonun kendi kütüphanesi; süper kullanıcı `X-Fair-Id` göndermeli. Panelde seçip toplu işlem (`library.jsx`): fuarda yayınevi / yazar fuardan çıkar (kütüphanede kalır), kitap ve kütüphane ekranında tamamen silinir; Excel seçilenleri ya da tümünü indirir |
 | Organizasyon | `/companies` (S), `PUT /companies/:id/brand` (logo, renk, **about** = Hakkımızda metni, telefon, e-posta, web, adres; S), `PUT /companies/:id/legal` (S), `GET` / `PUT /companies/:id/sms`, `GET /companies/:id/sms/stats` (S) |
 | Genel ayarlar | `/global-banners`, `/app-update` (zorunlu / önerilen güncelleme), `/app-info` ("Bulbi tarafından yapılmıştır" satırı), `/settings/review-account` (mağaza inceleme hesabı, S), `/scaling` (S) |
-| Bildirim | `POST /fairs/:id/notices/:nid/push`, `POST /fairs/:id/events/:eid/push`, `POST /fairs/:id/contest/notify`, `GET /fairs/:id/push-log` |
+| Bildirim | `POST /fairs/:id/notices/:nid/push`, `POST /fairs/:id/events/:eid/push`, `POST /fairs/:id/contest/notify`, `GET /fairs/:id/push-log`. Duyuru / etkinlik bildirimi kayıttan 25 sn (`PUSH_DELAY_SECONDS`) sonra arkada gider: uygulamalar veriyi ayrı sunucudan ve CDN'den ~20 sn'de alır, erken giden bildirimde "Duyuru bulunamadı" çıkar (4 Aralık). İleri tarihli duyurunun bildirimi gönderilemez |
 | Kişiler | `GET /visitors` (süzgeçli), `GET /visitors/:id`, `DELETE /visitors/:id` (S), `GET /deletions` (S) |
 | Yarışma | `GET /fairs/:id/contest` (sıralama), `POST` / `DELETE /fairs/:id/gift-claims`, `GET` / `PUT` / `DELETE /fairs/:id/staff/:telefon`, `GET /fairs/:id/task-codes` |
 | Yükleme | `POST /v1/admin/uploads`: jpeg, png ya da webp, en çok 5 MB |
